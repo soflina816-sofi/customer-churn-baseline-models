@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted,PASS,Notebook validation cell
+T02,Empty input,Empty input,Empty input,PASS,Notebook validation cell
+T03,Negative tickets,Negative predictor,Negative predictor,PASS,Notebook validation cell
